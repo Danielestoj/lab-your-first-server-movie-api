@@ -7,9 +7,9 @@ const PORT = process.env.PORT || 3000
 // Middleware para parsear JSON
 app.use(express.json())
 
-// =====================
+// ====================
 // DATOS EN MEMORIA
-// =====================
+// ====================
 let peliculas = [
   {
     id: 1,
