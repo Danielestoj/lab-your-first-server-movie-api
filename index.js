@@ -9,7 +9,7 @@ app.use(express.json())
 
 // ====================
 // DATOS EN MEMORIA
-// =====================
+// ====================
 let peliculas = [
   {
     id: 1,
